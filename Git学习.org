@@ -5,6 +5,9 @@ http://scottchacon.com/2010/06/09/pro-git-zh.html
 Git的基本概念和用法
 http://symfony.cn/articles/git-guide.html
 
+*** windows平台上的Git攻击
+http://symfony.cn/articles/git-clients-for-windows.html
+
 
 
 
