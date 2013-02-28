@@ -1,0 +1,10 @@
+*** 学习资源收集
+Pro Git 简体中文版
+http://scottchacon.com/2010/06/09/pro-git-zh.html
+
+Git的基本概念和用法
+http://symfony.cn/articles/git-guide.html
+
+
+
+
