@@ -45,3 +45,6 @@ http://hi.baidu.com/skyyjl/item/05ad8f627a18e12569105bcc
 (modify-coding-system-alist 'process "*" 'utf-8)
 
 有了上面的配置以后emacs就可以在终端中正确的现实中文了，下面就是如何处理不同字符集的中文文件了：
+
+
+设置 Emacs 文件系统的编码格式  http://blog.waterlin.org/articles/set-emacs-default-coding-system.html
