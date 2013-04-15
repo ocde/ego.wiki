@@ -11,4 +11,10 @@ Welcome to the ocde wiki!
 1. [[Emacs]]
 1. [[Git学习]]
 
-
+我在用的笔记：
+1. https://github.com/ocde/ego/wiki
+1. https://github.com/ocde/ego/issues?state=open
+1. https://workflowy.com/
+1. https://junqing.uservoice.com/
+1. orgmode
+1. onenote
