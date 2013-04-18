@@ -1,8 +1,7 @@
 
 
-
 Welcome to the ocde wiki!
-Leap motion: [[http://www.36kr.com/tag/Leap%20Motion]]
+
 1. [[愿景使命]]
 1. [[战略目标]]
 1. [[近期目标]]
@@ -21,3 +20,6 @@ Leap motion: [[http://www.36kr.com/tag/Leap%20Motion]]
 1. https://junqing.uservoice.com/
 1. orgmode
 1. onenote
+
+
+Leap motion: [[http://www.36kr.com/tag/Leap%20Motion]]
