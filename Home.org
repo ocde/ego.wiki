@@ -21,6 +21,5 @@ Welcome to the ocde wiki!
 
 Infotech
 
-Leap motion: [[http://www.36kr.com/tag/Leap%20Motion]] 
-
-Kinect: [[http://www.microsoft.com/zh-cn/kinectforwindows/]]
+* Leap motion: [[http://www.36kr.com/tag/Leap%20Motion]] 
+* Kinect: [[http://www.microsoft.com/zh-cn/kinectforwindows/]]
