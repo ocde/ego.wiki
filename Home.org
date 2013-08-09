@@ -1,5 +1,9 @@
 Welcome to the ocde wiki!
 
+关注的问题：https://github.com/ocde/ego/issues
+知识的整理：org-mode
+
+-----
 1. [[愿景使命]]
 1. [[战略目标]]
 1. [[近期目标]]
