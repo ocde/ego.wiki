@@ -1,9 +1,6 @@
 Welcome to the ocde wiki!
 
-关注的问题：https://github.com/ocde/ego/issues 
 
-知识的整理：org-mode
-
------
-
-[[More]]
+- 关注的问题：https://github.com/ocde/ego/issues 
+- 知识的整理：org-mode
+- https://github.com/ocde/ego/wiki/
