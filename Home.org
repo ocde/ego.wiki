@@ -6,9 +6,10 @@
 #+STARTUP: indent
 #+AUTHOR:G$D
 #+TITLE:junqing@2013
+* Modeling
+* Tutorial
+* Benchmarking
+* Hack
+* FAQ
+  https://github.com/ocde/ego/issues
 
-
-
-- 关注的问题：https://github.com/ocde/ego/issues 
-- 知识的整理：org-mode
-- https://github.com/ocde/ego/wiki/
