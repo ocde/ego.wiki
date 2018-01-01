@@ -6,6 +6,8 @@
 #+STARTUP: indent
 #+AUTHOR:G$D
 #+TITLE:junqing@2013
+
+[[俊卿读书]]
 **** Tutorial
 **** Modeling
 **** Benchmarking
