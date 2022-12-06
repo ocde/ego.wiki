@@ -5,7 +5,7 @@
 #+TAGS: Modeling(m) Tutorials(t) Benchmarking(b) Hack(h) FAQ(q) Money(y) project(p)
 #+STARTUP: indent
 #+AUTHOR:G$D
-#+TITLE:junqing@2013| 改善家产品服务
+#+TITLE:junqing@2013| 改善家产品服务体系
 
 [[俊卿读书]]
 
