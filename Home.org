@@ -5,9 +5,11 @@
 #+TAGS: Modeling(m) Tutorials(t) Benchmarking(b) Hack(h) FAQ(q) Money(y) project(p)
 #+STARTUP: indent
 #+AUTHOR:G$D
-#+TITLE:junqing@2013
+#+TITLE:junqing@2013| 改善家产品服务
 
 [[俊卿读书]]
+
+<img width="566" alt="改善家产品服务体系" src="https://user-images.githubusercontent.com/1627944/205815491-71371dd5-2a34-4ce0-b761-d4a827cdb79b.png">
 
 * 未来工厂参访
 **** Tutorial
@@ -26,6 +28,8 @@
 * 未来工厂社区
 **** Hacking
 **** FAQ/Social Learning
+
+
 
 https://github.com/ocde/ego/issues
 
