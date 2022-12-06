@@ -9,7 +9,7 @@
 
 [[俊卿读书]]
 
-<img width="566" alt="改善家产品服务体系" src="https://user-images.githubusercontent.com/1627944/205815491-71371dd5-2a34-4ce0-b761-d4a827cdb79b.png">
+[[https://user-images.githubusercontent.com/1627944/205815491-71371dd5-2a34-4ce0-b761-d4a827cdb79b.png]]
 
 * 未来工厂参访
 **** Tutorial
