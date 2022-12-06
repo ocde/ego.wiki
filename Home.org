@@ -8,15 +8,26 @@
 #+TITLE:junqing@2013
 
 [[俊卿读书]]
+
+* 未来工厂参访
 **** Tutorial
-**** Modeling
 **** Benchmarking
-**** Peers
+
+* 未来工作坊
+**** Modeling
+**** Cases
+
+* 未来工厂能力营
 **** Projects
-**** Passion
-**** Hack
-**** FAQ
-  https://github.com/ocde/ego/issues
+**** Peers
+**** play
+**** Publish
+
+* 未来工厂社区
+**** Hacking
+**** FAQ/Social Learning
+
+https://github.com/ocde/ego/issues
 
 #+BEGIN_QUOTE
 Hello
